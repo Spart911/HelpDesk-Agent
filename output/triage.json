@@ -1,0 +1,1665 @@
+[
+  {
+    "ticket_id": "ticket_001",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент запрашивает возврат средств за тариф Starter.",
+    "entities": [
+      "INV-12001",
+      "Starter"
+    ],
+    "customer_quotes": [
+      "Оплатил Starter 8 дней назад",
+      "хочу возврат средств",
+      "Прошу оформить refund"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.79,
+    "prompt_tokens": 557,
+    "completion_tokens": 279,
+    "cost_usd": 0.000156
+  },
+  {
+    "ticket_id": "ticket_002",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь спрашивает, как привязать домен shop-example.ru к VPS 185.10.20.5.",
+    "entities": [
+      "shop-example.ru",
+      "185.10.20.5",
+      "ns1.cloudhost.ru"
+    ],
+    "customer_quotes": [
+      "Как привязать домен shop-example.ru к VPS 185.10.20.5?",
+      "NS уже сменил на ns1.cloudhost.ru",
+      "но TTL не знаю."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.76,
+    "prompt_tokens": 560,
+    "completion_tokens": 326,
+    "cost_usd": 0.00017
+  },
+  {
+    "ticket_id": "ticket_003",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Простой production-сайта shop-example.ru на тарифе business с IP 185.44.10.2 длится 4 часа, требуется ETA.",
+    "entities": [
+      "shop-example.ru",
+      "185.44.10.2",
+      "business"
+    ],
+    "customer_quotes": [
+      "Production down!",
+      "shop-example.ru не открывается 4 часа",
+      "Нужен ETA!"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.8,
+    "prompt_tokens": 557,
+    "completion_tokens": 342,
+    "cost_usd": 0.000174
+  },
+  {
+    "ticket_id": "ticket_004",
+    "category": "access",
+    "severity": 3,
+    "summary": "Пользователь user42@mail.ru заблокирован из-за 5 неверных попыток входа, не может войти в панель управления.",
+    "entities": [
+      "user42@mail.ru"
+    ],
+    "customer_quotes": [
+      "Не могу войти в панель",
+      "5 раз wrong password",
+      "аккаунт заблокирован"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.71,
+    "prompt_tokens": 549,
+    "completion_tokens": 411,
+    "cost_usd": 0.000192
+  },
+  {
+    "ticket_id": "ticket_005",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Клиент спрашивает, нормально ли, что VPS order_id=ORD-555001 находится в статусе building уже 70 минут.",
+    "entities": [
+      "order_id=ORD-555001"
+    ],
+    "customer_quotes": [
+      "VPS order_id=ORD-555001 в статусе building уже 70 минут. Это нормально?"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.87,
+    "prompt_tokens": 541,
+    "completion_tokens": 305,
+    "cost_usd": 0.000161
+  },
+  {
+    "ticket_id": "ticket_006",
+    "category": "access",
+    "severity": 3,
+    "summary": "Пользователь сообщает, что SSH-соединение с IP 185.63.136.180 отклонено, хотя панель показывает статус active.",
+    "entities": [
+      "185.63.136.180"
+    ],
+    "customer_quotes": [
+      "Панель показывает active",
+      "SSH connection refused на 185.63.136.180"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.51,
+    "prompt_tokens": 551,
+    "completion_tokens": 439,
+    "cost_usd": 0.0002
+  },
+  {
+    "ticket_id": "ticket_007",
+    "category": "bug",
+    "severity": 4,
+    "summary": "Восстановление снимка зависло на 90%, требуется срочная помощь.",
+    "entities": [],
+    "customer_quotes": [
+      "Snapshot restore завис на 90%",
+      "ticket нужен срочно",
+      "Я новичок, объясните простыми словами?"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.02,
+    "prompt_tokens": 547,
+    "completion_tokens": 312,
+    "cost_usd": 0.000164
+  },
+  {
+    "ticket_id": "ticket_008",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Отказано в SSH-подключении к серверу 185.64.255.102, хотя панель показывает статус active.",
+    "entities": [
+      "185.64.255.102"
+    ],
+    "customer_quotes": [
+      "SSH connection refused на 185.64.255.102",
+      "Отвётьтё быстрёё!"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.7,
+    "prompt_tokens": 553,
+    "completion_tokens": 268,
+    "cost_usd": 0.000152
+  },
+  {
+    "ticket_id": "ticket_009",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Сервер 185.239.204.93 не загружается после переустановки ОС",
+    "entities": [
+      "185.239.204.93"
+    ],
+    "customer_quotes": [
+      "После reinstall ОС на 185.239.204.93 сервер не bootится",
+      "Я новичок, объясните простыми словами?"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.12,
+    "prompt_tokens": 553,
+    "completion_tokens": 455,
+    "cost_usd": 0.000205
+  },
+  {
+    "ticket_id": "ticket_010",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент сообщает о двойном списании 2990 ₽ по счету INV-33001 и просит вернуть дублирующий платеж.",
+    "entities": [
+      "INV-33001"
+    ],
+    "customer_quotes": [
+      "Списали дважды 2990 ₽ за один период",
+      "Прошу вернуть duplicate charge"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.16,
+    "prompt_tokens": 549,
+    "completion_tokens": 257,
+    "cost_usd": 0.000149
+  },
+  {
+    "ticket_id": "ticket_011",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Отказано в SSH-подключении к серверу 185.206.174.29, панель показывает активный статус, но ping не отвечает.",
+    "entities": [
+      "185.206.174.29"
+    ],
+    "customer_quotes": [
+      "ping timeout"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.16,
+    "prompt_tokens": 544,
+    "completion_tokens": 379,
+    "cost_usd": 0.000182
+  },
+  {
+    "ticket_id": "ticket_012",
+    "category": "incident",
+    "severity": 4,
+    "summary": "SSH connection refused на 185.225.101.40, хотя панель показывает active",
+    "entities": [
+      "185.225.101.40"
+    ],
+    "customer_quotes": [
+      "Панель показывает active, но SSH connection refused на 185.225.101.40.",
+      "Ответьте быстрее!"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.86,
+    "prompt_tokens": 545,
+    "completion_tokens": 304,
+    "cost_usd": 0.000161
+  },
+  {
+    "ticket_id": "ticket_013",
+    "category": "bug",
+    "severity": 3,
+    "summary": "Пользователь сообщает о зависании VPS заказа ORD-120422 в статусе building с таймаутом ping.",
+    "entities": [
+      "ORD-120422"
+    ],
+    "customer_quotes": [
+      "VPS order_id=ORD-120422 в статусе building уже 50 минут. Это нормально?",
+      "Trace: ping timeout."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.9,
+    "prompt_tokens": 546,
+    "completion_tokens": 309,
+    "cost_usd": 0.000163
+  },
+  {
+    "ticket_id": "ticket_014",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Снимок (snapshot) восстановления завис на этапе 90%",
+    "entities": [
+      "snapshot"
+    ],
+    "customer_quotes": [
+      "Snapshot restore завис на 90%"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.78,
+    "prompt_tokens": 540,
+    "completion_tokens": 274,
+    "cost_usd": 0.000152
+  },
+  {
+    "ticket_id": "ticket_015",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Клиент запрашивает инструкцию по включению SSL Let's Encrypt для домена api-startup.io на VPS 185.20.1.10.",
+    "entities": [
+      "api-startup.io",
+      "185.20.1.10"
+    ],
+    "customer_quotes": [
+      "Подскажите как включить SSL Let's Encrypt для api-startup.io на VPS 185.20.1.10."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.48,
+    "prompt_tokens": 547,
+    "completion_tokens": 309,
+    "cost_usd": 0.000163
+  },
+  {
+    "ticket_id": "ticket_016",
+    "category": "bug",
+    "severity": 3,
+    "summary": "Клиент сообщил, что после добавления правила файрвола порт 443 остаётся закрытым снаружи и пинг не проходит.",
+    "entities": [
+      "185.15.117.151",
+      "443 port"
+    ],
+    "customer_quotes": [
+      "Firewall rule добавил, но порт 443 closed снаружи 185.15.117.151",
+      "Trace: ping timeout"
+    ],
+    "persona_id": null,
+    "latency_sec": 8.46,
+    "prompt_tokens": 555,
+    "completion_tokens": 813,
+    "cost_usd": 0.000305
+  },
+  {
+    "ticket_id": "ticket_017",
+    "category": "incident",
+    "severity": 5,
+    "summary": "DNS не резолвится для домена client-site.ru, план pro, проект не работает уже 3 дня.",
+    "entities": [
+      "client-site.ru",
+      "pro"
+    ],
+    "customer_quotes": [
+      "DNS не резолвится уже 3 день",
+      "проект лежит",
+      "domain=client-site.ru plan=pro"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.98,
+    "prompt_tokens": 542,
+    "completion_tokens": 339,
+    "cost_usd": 0.000171
+  },
+  {
+    "ticket_id": "ticket_018",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Восстановление снимка зависло на 90%, клиент переживает за данные.",
+    "entities": [],
+    "customer_quotes": [
+      "Snapshot restore завис на 90%, ticket нужен срочно.",
+      "Очень переживаю за данные."
+    ],
+    "persona_id": null,
+    "latency_sec": 4.94,
+    "prompt_tokens": 543,
+    "completion_tokens": 366,
+    "cost_usd": 0.000179
+  },
+  {
+    "ticket_id": "ticket_019",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Клиент сообщает о просрочке оплаты и приостановке VPS, ссылается на счет INV-17100.",
+    "entities": [
+      "INV-17100"
+    ],
+    "customer_quotes": [
+      "Просрочил оплату на 2 дня — VPS уже suspend?",
+      "invoice_id=INV-17100"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.17,
+    "prompt_tokens": 556,
+    "completion_tokens": 298,
+    "cost_usd": 0.000161
+  },
+  {
+    "ticket_id": "ticket_020",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Запрос частичного возврата средств за тариф Starter, счет INV-22001.",
+    "entities": [
+      "Starter",
+      "INV-22001"
+    ],
+    "customer_quotes": [
+      "Нужен partial refund",
+      "прошло 13 дней с первого платежа Starter",
+      "invoice INV-22001"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.75,
+    "prompt_tokens": 542,
+    "completion_tokens": 282,
+    "cost_usd": 0.000155
+  },
+  {
+    "ticket_id": "ticket_021",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент запрашивает возврат средств по тарифу business, оплаченному 20 дней назад, счет INV-31798.",
+    "entities": [
+      "business",
+      "INV-31798"
+    ],
+    "customer_quotes": [
+      "Хочу refund по тарифу business",
+      "Оплатил 20 дней назад",
+      "invoice INV-31798"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.62,
+    "prompt_tokens": 552,
+    "completion_tokens": 440,
+    "cost_usd": 0.0002
+  },
+  {
+    "ticket_id": "ticket_022",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент сообщает о неожиданном списании 1490 ₽ без предупреждения по заказу ORD-830429.",
+    "entities": [
+      "ORD-830429"
+    ],
+    "customer_quotes": [
+      "Почему с карты списали 1490 ₽ без предупреждения?"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.58,
+    "prompt_tokens": 557,
+    "completion_tokens": 407,
+    "cost_usd": 0.000192
+  },
+  {
+    "ticket_id": "ticket_023",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Пользователь сообщает о двойном списании 490 ₽ по счету INV-51104 и просит вернуть средства.",
+    "entities": [
+      "INV-51104"
+    ],
+    "customer_quotes": [
+      "Списали дважды 490 ₽ за один пёриод.",
+      "Прошу вёрнуть."
+    ],
+    "persona_id": null,
+    "latency_sec": 4.88,
+    "prompt_tokens": 563,
+    "completion_tokens": 404,
+    "cost_usd": 0.000192
+  },
+  {
+    "ticket_id": "ticket_024",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Клиент сообщает о двойном списании 490 ₽ за один период по invoice INV-87992 и просит возврат.",
+    "entities": [
+      "INV-87992",
+      "490"
+    ],
+    "customer_quotes": [
+      "Списали дважды 490 ₽ за один период. Прошу вернуть.",
+      "Я новичок, объясните простыми словами?"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.38,
+    "prompt_tokens": 565,
+    "completion_tokens": 262,
+    "cost_usd": 0.000152
+  },
+  {
+    "ticket_id": "ticket_025",
+    "category": "access",
+    "severity": 3,
+    "summary": "Пользователь потерял доступ к почте и просит восстановить панель управления, указав последний платеж INV-88001.",
+    "entities": [
+      "INV-88001"
+    ],
+    "customer_quotes": [
+      "Потерял доступ к почте",
+      "нужно восстановить панель"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.71,
+    "prompt_tokens": 550,
+    "completion_tokens": 330,
+    "cost_usd": 0.000169
+  },
+  {
+    "ticket_id": "ticket_026",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Клиент просрочил оплату на 2 дня, VPS приостановлен, указан invoice INV-51441.",
+    "entities": [
+      "INV-51441"
+    ],
+    "customer_quotes": [
+      "Просрочил оплату на 2 дня — VPS уже suspend?",
+      "invoice_id=INV-51441",
+      "Ну или не отвечайте, как обычно."
+    ],
+    "persona_id": null,
+    "latency_sec": 5.07,
+    "prompt_tokens": 555,
+    "completion_tokens": 420,
+    "cost_usd": 0.000195
+  },
+  {
+    "ticket_id": "ticket_027",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Запрос возврата средств по тарифу business (инвойс INV-58434).",
+    "entities": [
+      "business",
+      "INV-58434"
+    ],
+    "customer_quotes": [
+      "Хочу refund по тарифу business",
+      "Оплатил 10 дней назад",
+      "invoice INV-58434"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.08,
+    "prompt_tokens": 552,
+    "completion_tokens": 205,
+    "cost_usd": 0.000135
+  },
+  {
+    "ticket_id": "ticket_028",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент запрашивает возврат средств по тарифу business, оплаченному 8 дней назад, счет INV-44664.",
+    "entities": [
+      "business",
+      "INV-44664"
+    ],
+    "customer_quotes": [
+      "Хочу refund по тарифу business.",
+      "Оплатил 8 дней назад.",
+      "invoice INV-44664."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.26,
+    "prompt_tokens": 552,
+    "completion_tokens": 224,
+    "cost_usd": 0.00014
+  },
+  {
+    "ticket_id": "ticket_029",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент запрашивает частичный возврат средств за тариф Starter, прошло 13 дней с первого платежа.",
+    "entities": [
+      "Starter"
+    ],
+    "customer_quotes": [
+      "Нужен partial refund — прошло 13 дней с первого платежа Starter."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.89,
+    "prompt_tokens": 547,
+    "completion_tokens": 320,
+    "cost_usd": 0.000166
+  },
+  {
+    "ticket_id": "ticket_030",
+    "category": "bug",
+    "severity": 3,
+    "summary": "Клиент сообщает, что после добавления firewall правила для порта 443 на IP 185.50.1.1 порт остаётся закрытым извне в течение 10 минут.",
+    "entities": [
+      "185.50.1.1"
+    ],
+    "customer_quotes": [
+      "Добавил firewall rule для 443 на 185.50.1.1",
+      "порт closed снаружи уже 10 минут"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.37,
+    "prompt_tokens": 549,
+    "completion_tokens": 486,
+    "cost_usd": 0.000213
+  },
+  {
+    "ticket_id": "ticket_031",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент запрашивает частичный возврат средств для тарифа Starter после 13 дней с первого платежа.",
+    "entities": [
+      "Starter"
+    ],
+    "customer_quotes": [
+      "Нужен partial refund",
+      "прошло 13 дней с первого платежа Starter"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.1,
+    "prompt_tokens": 545,
+    "completion_tokens": 479,
+    "cost_usd": 0.00021
+  },
+  {
+    "ticket_id": "ticket_032",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Клиент запрашивает возврат средств за тариф Business по счету INV-97416.",
+    "entities": [
+      "business",
+      "INV-97416"
+    ],
+    "customer_quotes": [
+      "СРОЧНО: Хочу refund по тарифу business.",
+      "invoice INV-97416."
+    ],
+    "persona_id": null,
+    "latency_sec": 2.85,
+    "prompt_tokens": 548,
+    "completion_tokens": 193,
+    "cost_usd": 0.000131
+  },
+  {
+    "ticket_id": "ticket_033",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Клиент просрочил оплату на 2 дня, его VPS приостановлен, запрашивает объяснение.",
+    "entities": [
+      "INV-13248"
+    ],
+    "customer_quotes": [
+      "Просрочил оплату на 2 дня — VPS уже suspend?",
+      "объясните простыми словами"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.6,
+    "prompt_tokens": 557,
+    "completion_tokens": 403,
+    "cost_usd": 0.000191
+  },
+  {
+    "ticket_id": "ticket_034",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Клиент просрочил оплату по счету INV-39154 на 2 дня и сообщает, что VPS приостановлен, просит ответить быстрее.",
+    "entities": [
+      "INV-39154"
+    ],
+    "customer_quotes": [
+      "Просрочил оплату на 2 дня",
+      "VPS уже suspend?",
+      "Ответьте быстрее!"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.26,
+    "prompt_tokens": 550,
+    "completion_tokens": 467,
+    "cost_usd": 0.000208
+  },
+  {
+    "ticket_id": "ticket_035",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Вопрос о восстановлении бэкапа на новый сервер для тарифа Pro.",
+    "entities": [
+      "pro"
+    ],
+    "customer_quotes": [
+      "Как сделать restore бэкапа на новый сервер?",
+      "plan=pro"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.36,
+    "prompt_tokens": 535,
+    "completion_tokens": 234,
+    "cost_usd": 0.00014
+  },
+  {
+    "ticket_id": "ticket_036",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Клиент сообщает о двойном списании 5990 ₽ по счету INV-24208 и просит возврат.",
+    "entities": [
+      "INV-24208"
+    ],
+    "customer_quotes": [
+      "Списали дважды 5990 ₽ за один период.",
+      "Прошу вернуть."
+    ],
+    "persona_id": null,
+    "latency_sec": 5.7,
+    "prompt_tokens": 564,
+    "completion_tokens": 596,
+    "cost_usd": 0.000246
+  },
+  {
+    "ticket_id": "ticket_037",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь спрашивает, как открыть порт 5432 в firewall для IP 185.27.169.160.",
+    "entities": [
+      "185.27.169.160",
+      "5432"
+    ],
+    "customer_quotes": [
+      "Не понимаю как открыть порт 5432",
+      "Ответьте быстрее!"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.77,
+    "prompt_tokens": 548,
+    "completion_tokens": 299,
+    "cost_usd": 0.00016
+  },
+  {
+    "ticket_id": "ticket_038",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Клиент спрашивает, как выполнить апгрейд тарифа с Starter на Pro без даунтайма.",
+    "entities": [
+      "Starter",
+      "Pro"
+    ],
+    "customer_quotes": [
+      "Как upgrade с Starter на Pro без даунтайма?",
+      "Ну или не отвечайте, как обычно"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.61,
+    "prompt_tokens": 542,
+    "completion_tokens": 413,
+    "cost_usd": 0.000192
+  },
+  {
+    "ticket_id": "ticket_039",
+    "category": "howto",
+    "severity": 1,
+    "summary": "Клиент спрашивает, как выполнить upgrade с плана Starter на Pro без даунтайма, и просит объяснить простыми словами.",
+    "entities": [
+      "Starter",
+      "Pro"
+    ],
+    "customer_quotes": [
+      "Как upgrade с Starter на Pro без даунтайма?",
+      "Я новичок, объясните простыми словами?"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.24,
+    "prompt_tokens": 544,
+    "completion_tokens": 233,
+    "cost_usd": 0.000141
+  },
+  {
+    "ticket_id": "ticket_040",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Запрос на получение SLA-кредита за двухчасовой downtime на плане Pro.",
+    "entities": [
+      "Pro"
+    ],
+    "customer_quotes": [
+      "Был downtime 2 часа на Pro вчера.",
+      "Как получить SLA кредит 99.9%?"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.62,
+    "prompt_tokens": 542,
+    "completion_tokens": 354,
+    "cost_usd": 0.000175
+  },
+  {
+    "ticket_id": "ticket_041",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь спрашивает, как восстановить бэкап на новый сервер с тарифным планом business.",
+    "entities": [
+      "plan=business"
+    ],
+    "customer_quotes": [
+      "Как сделать restore бэкапа на новый сервер?",
+      "Очень переживаю за данные."
+    ],
+    "persona_id": null,
+    "latency_sec": 5.22,
+    "prompt_tokens": 544,
+    "completion_tokens": 527,
+    "cost_usd": 0.000224
+  },
+  {
+    "ticket_id": "ticket_042",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Запрос на частичный возврат средств для тарифа Starter по инвойсу INV-44201, прошло 13 дней с оплаты.",
+    "entities": [
+      "Starter",
+      "INV-44201"
+    ],
+    "customer_quotes": [
+      "Хочу refund Starter",
+      "прошло 13 дней с оплаты",
+      "Edge case partial refund"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.12,
+    "prompt_tokens": 544,
+    "completion_tokens": 527,
+    "cost_usd": 0.000224
+  },
+  {
+    "ticket_id": "ticket_043",
+    "category": "howto",
+    "severity": 1,
+    "summary": "Помощь по открытию порта 5432 в firewall для IP 185.244.62.117.",
+    "entities": [
+      "185.244.62.117",
+      "5432"
+    ],
+    "customer_quotes": [
+      "Не понимаю как открыть порт 5432 в firewall для 185.244.62.117."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.14,
+    "prompt_tokens": 551,
+    "completion_tokens": 266,
+    "cost_usd": 0.000152
+  },
+  {
+    "ticket_id": "ticket_044",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь спрашивает, как выполнить апгрейд с тарифа Starter на Pro без даунтайма.",
+    "entities": [
+      "Starter",
+      "Pro"
+    ],
+    "customer_quotes": [
+      "Как upgrade с Starter на Pro без даунтайма?",
+      "Trace: ping timeout."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.47,
+    "prompt_tokens": 536,
+    "completion_tokens": 268,
+    "cost_usd": 0.00015
+  },
+  {
+    "ticket_id": "ticket_045",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь спрашивает, как выполнить апгрейд тарифа с Starter на Pro без даунтайма.",
+    "entities": [
+      "Starter",
+      "Pro"
+    ],
+    "customer_quotes": [
+      "Как upgrade с Starter на Pro без даунтайма?"
+    ],
+    "persona_id": null,
+    "latency_sec": 2.84,
+    "prompt_tokens": 531,
+    "completion_tokens": 194,
+    "cost_usd": 0.000129
+  },
+  {
+    "ticket_id": "ticket_046",
+    "category": "howto",
+    "severity": 1,
+    "summary": "Как привязать домен api-startup.io к VPS 185.190.109.17.",
+    "entities": [
+      "api-startup.io",
+      "185.190.109.17"
+    ],
+    "customer_quotes": [
+      "Как привязать домен api-startup.io к VPS 185.190.109.17?",
+      "NS уже сменил.",
+      "Trace: ping 100%."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.49,
+    "prompt_tokens": 554,
+    "completion_tokens": 334,
+    "cost_usd": 0.000171
+  },
+  {
+    "ticket_id": "ticket_047",
+    "category": "howto",
+    "severity": 3,
+    "summary": "Как открыть порт 5432 в firewall для 185.229.194.123.",
+    "entities": [
+      "185.229.194.123",
+      "порт 5432"
+    ],
+    "customer_quotes": [
+      "НЕ ПОНИМАЮ КАК ОТКРЫТЬ ПОРТ 5432 В FIREWALL ДЛЯ 185.229.194.123. СРОЧНО!!!"
+    ],
+    "persona_id": null,
+    "latency_sec": 6.67,
+    "prompt_tokens": 564,
+    "completion_tokens": 686,
+    "cost_usd": 0.000271
+  },
+  {
+    "ticket_id": "ticket_048",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Клиент спрашивает как открыть порт 5432 для IP 185.79.223.125 в firewall.",
+    "entities": [
+      "185.79.223.125",
+      "5432"
+    ],
+    "customer_quotes": [
+      "Не понимаю как открыть порт 5432 в firewall для 185.79.223.125."
+    ],
+    "persona_id": null,
+    "latency_sec": 2.96,
+    "prompt_tokens": 554,
+    "completion_tokens": 238,
+    "cost_usd": 0.000144
+  },
+  {
+    "ticket_id": "ticket_049",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Как включить SSL для shop-example.ru на VPS 185.31.219.35",
+    "entities": [
+      "shop-example.ru",
+      "185.31.219.35"
+    ],
+    "customer_quotes": [
+      "Подскажите как включить SSL для shop-example.ru на VPS 185.31.219.35"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.0,
+    "prompt_tokens": 555,
+    "completion_tokens": 247,
+    "cost_usd": 0.000147
+  },
+  {
+    "ticket_id": "ticket_050",
+    "category": "access",
+    "severity": 2,
+    "summary": "Ссылка сброса пароля истекла, требуется новая.",
+    "entities": [],
+    "customer_quotes": [
+      "Ссылка сброса пароля expired, прошло 2 часа."
+    ],
+    "persona_id": null,
+    "latency_sec": 2.94,
+    "prompt_tokens": 541,
+    "completion_tokens": 187,
+    "cost_usd": 0.000128
+  },
+  {
+    "ticket_id": "ticket_051",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь спрашивает, как открыть порт 5432 в файрволе для IP 185.176.35.200.",
+    "entities": [
+      "185.176.35.200",
+      "5432"
+    ],
+    "customer_quotes": [
+      "Не понимаю как открыть порт 5432 в firewall для 185.176.35.200."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.38,
+    "prompt_tokens": 551,
+    "completion_tokens": 292,
+    "cost_usd": 0.000159
+  },
+  {
+    "ticket_id": "ticket_052",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь запрашивает инструкцию по включению SSL для домена api-startup.io на VPS 185.131.58.145.",
+    "entities": [
+      "api-startup.io",
+      "185.131.58.145"
+    ],
+    "customer_quotes": [
+      "СРОЧНО: Подскажите как включить SSL",
+      "для api-startup.io",
+      "на VPS 185.131.58.145"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.0,
+    "prompt_tokens": 548,
+    "completion_tokens": 461,
+    "cost_usd": 0.000206
+  },
+  {
+    "ticket_id": "ticket_053",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь спрашивает, как восстановить бэкап на новый сервер с тарифом starter.",
+    "entities": [
+      "starter"
+    ],
+    "customer_quotes": [
+      "Как сделать restore бэкапа на новый сервер?",
+      "plan=starter"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.88,
+    "prompt_tokens": 546,
+    "completion_tokens": 442,
+    "cost_usd": 0.0002
+  },
+  {
+    "ticket_id": "ticket_054",
+    "category": "howto",
+    "severity": 1,
+    "summary": "Клиент спрашивает, как открыть порт 5432 в firewall для IP 185.227.61.204.",
+    "entities": [
+      "185.227.61.204"
+    ],
+    "customer_quotes": [
+      "Не понимаю как открыть порт 5432 в firewall для 185.227.61.204."
+    ],
+    "persona_id": null,
+    "latency_sec": 4.14,
+    "prompt_tokens": 554,
+    "completion_tokens": 391,
+    "cost_usd": 0.000187
+  },
+  {
+    "ticket_id": "ticket_055",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Заказ ORD-991001 не выполнен после оплаты, production клиентов недоступен на IP 185.99.1.1",
+    "entities": [
+      "ORD-991001",
+      "185.99.1.1"
+    ],
+    "customer_quotes": [
+      "order ORD-991001 failed после оплаты",
+      "production клиентов лежит на ip 185.99.1.1",
+      "INCIDENT"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.15,
+    "prompt_tokens": 548,
+    "completion_tokens": 260,
+    "cost_usd": 0.00015
+  },
+  {
+    "ticket_id": "ticket_056",
+    "category": "access",
+    "severity": 4,
+    "summary": "Клиент потерял доступ к почте и просит восстановить панель, ссылаясь на счет INV-67080.",
+    "entities": [
+      "INV-67080"
+    ],
+    "customer_quotes": [
+      "ПОТЕРЯЛ ДОСТУП К ПОЧТЕ",
+      "НУЖНО ВОССТАНОВИТЬ ПАНЕЛЬ",
+      "СРОЧНО!!!"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.61,
+    "prompt_tokens": 569,
+    "completion_tokens": 418,
+    "cost_usd": 0.000197
+  },
+  {
+    "ticket_id": "ticket_057",
+    "category": "access",
+    "severity": 3,
+    "summary": "Пользователь заблокирован после 5 неудачных попыток входа, запрос на разблокировку.",
+    "entities": [
+      "user30@mail.ru"
+    ],
+    "customer_quotes": [
+      "Не могу войти в панель",
+      "5 раз wrong password",
+      "аккаунт заблокирован"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.9,
+    "prompt_tokens": 554,
+    "completion_tokens": 353,
+    "cost_usd": 0.000176
+  },
+  {
+    "ticket_id": "ticket_058",
+    "category": "howto",
+    "severity": 2,
+    "summary": "Пользователь сменил телефон для двухфакторной аутентификации и просит объяснить, как войти в аккаунт.",
+    "entities": [
+      "pro",
+      "2FA"
+    ],
+    "customer_quotes": [
+      "2FA телефон сменил — как войти?",
+      "Я новичок, объясните простыми словами?"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.78,
+    "prompt_tokens": 546,
+    "completion_tokens": 318,
+    "cost_usd": 0.000165
+  },
+  {
+    "ticket_id": "ticket_059",
+    "category": "access",
+    "severity": 2,
+    "summary": "Клиент потерял доступ к почте и просит восстановить панель управления.",
+    "entities": [
+      "INV-63271"
+    ],
+    "customer_quotes": [
+      "Потёрял доступ к почтё, нужно восстановить панёль."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.17,
+    "prompt_tokens": 558,
+    "completion_tokens": 228,
+    "cost_usd": 0.000142
+  },
+  {
+    "ticket_id": "ticket_060",
+    "category": "billing",
+    "severity": 3,
+    "summary": "Клиент просрочил оплату на 2 дня, спрашивает, приостановлен ли VPS, указан счёт INV-66001.",
+    "entities": [
+      "INV-66001"
+    ],
+    "customer_quotes": [
+      "Просрочил оплату на 2 дня — VPS уже suspend? invoice_id=INV-66001"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.32,
+    "prompt_tokens": 544,
+    "completion_tokens": 450,
+    "cost_usd": 0.000202
+  },
+  {
+    "ticket_id": "ticket_061",
+    "category": "access",
+    "severity": 3,
+    "summary": "Клиент потерял доступ к почте и просит восстановить панель управления.",
+    "entities": [
+      "INV-25814"
+    ],
+    "customer_quotes": [
+      "Потерял доступ к почте, нужно восстановить панель.",
+      "Ну или не отвечайте, как обычно."
+    ],
+    "persona_id": null,
+    "latency_sec": 4.58,
+    "prompt_tokens": 554,
+    "completion_tokens": 408,
+    "cost_usd": 0.000192
+  },
+  {
+    "ticket_id": "ticket_062",
+    "category": "bug",
+    "severity": 3,
+    "summary": "Пользователь сообщает об истечении ссылки сброса пароля через 2 часа и ошибке тайм-аута ping.",
+    "entities": [],
+    "customer_quotes": [
+      "Ссылка сброса пароля expired",
+      "Trace: ping timeout",
+      "(опечатка)"
+    ],
+    "persona_id": null,
+    "latency_sec": 8.72,
+    "prompt_tokens": 546,
+    "completion_tokens": 706,
+    "cost_usd": 0.000274
+  },
+  {
+    "ticket_id": "ticket_063",
+    "category": "access",
+    "severity": 2,
+    "summary": "Пользователь не может войти в панель управления из-за блокировки после 5 неудачных попыток.",
+    "entities": [
+      "user292@mail.ru"
+    ],
+    "customer_quotes": [
+      "Не могу войти в панель",
+      "аккаунт заблокирован",
+      "email user292@mail.ru"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.2,
+    "prompt_tokens": 555,
+    "completion_tokens": 348,
+    "cost_usd": 0.000175
+  },
+  {
+    "ticket_id": "ticket_064",
+    "category": "access",
+    "severity": 3,
+    "summary": "Клиент потерял доступ к почте и просит восстановить панель управления.",
+    "entities": [
+      "INV-16734"
+    ],
+    "customer_quotes": [
+      "Потерял доступ к почте, нужно восстановить панель."
+    ],
+    "persona_id": null,
+    "latency_sec": 3.26,
+    "prompt_tokens": 552,
+    "completion_tokens": 244,
+    "cost_usd": 0.000146
+  },
+  {
+    "ticket_id": "ticket_065",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Пользователь спрашивает, когда эскалировать на L2 при incident severity 4.",
+    "entities": [],
+    "customer_quotes": [
+      "Когда эскалировать на L2?",
+      "У нас incident severity 4"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.19,
+    "prompt_tokens": 535,
+    "completion_tokens": 405,
+    "cost_usd": 0.000188
+  },
+  {
+    "ticket_id": "ticket_066",
+    "category": "access",
+    "severity": 3,
+    "summary": "На VPS 185.166.50.243 после добавления SSH ключа все равно запрашивается пароль.",
+    "entities": [
+      "185.166.50.243"
+    ],
+    "customer_quotes": [
+      "ДОБАВИЛ SSH КЛЮЧ, НО НА VPS 185.166.50.243 ВСЁ ЕЩЁ ПРОСИТ ПАРОЛЬ. СРОЧНО!!!"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.32,
+    "prompt_tokens": 566,
+    "completion_tokens": 374,
+    "cost_usd": 0.000184
+  },
+  {
+    "ticket_id": "ticket_067",
+    "category": "access",
+    "severity": 3,
+    "summary": "Пользователь не может войти в панель из-за блокировки аккаунта после 5 неудачных попыток.",
+    "entities": [
+      "user462@mail.ru"
+    ],
+    "customer_quotes": [
+      "Не могу войти в панель — 5 раз wrong password, аккаунт заблокирован.",
+      "email user462@mail.ru",
+      "Ну или не отвечайте, как обычно."
+    ],
+    "persona_id": null,
+    "latency_sec": 4.44,
+    "prompt_tokens": 560,
+    "completion_tokens": 408,
+    "cost_usd": 0.000193
+  },
+  {
+    "ticket_id": "ticket_068",
+    "category": "access",
+    "severity": 3,
+    "summary": "Потерян доступ к почте, требуется восстановление панели управления.",
+    "entities": [
+      "INV-47762"
+    ],
+    "customer_quotes": [
+      "Потерял доступ к почте, нужно восстановить панель.",
+      "invoice_id=INV-47762",
+      "Ответьте быстрее!"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.45,
+    "prompt_tokens": 549,
+    "completion_tokens": 266,
+    "cost_usd": 0.000151
+  },
+  {
+    "ticket_id": "ticket_069",
+    "category": "access",
+    "severity": 3,
+    "summary": "Пользователь сменил телефон для 2FA и не может войти.",
+    "entities": [
+      "plan=business"
+    ],
+    "customer_quotes": [
+      "2FA тёлёфон смёнил",
+      "как войти?"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.41,
+    "prompt_tokens": 543,
+    "completion_tokens": 377,
+    "cost_usd": 0.000182
+  },
+  {
+    "ticket_id": "ticket_070",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Клиент сообщает о полном отказе кластера 185.80.1.1 на тарифе Business plan.",
+    "entities": [
+      "185.80.1.1",
+      "Business plan"
+    ],
+    "customer_quotes": [
+      "Полный outage кластера 185.80.1.1, Business plan, severity 5",
+      "как часто обновления ETA?"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.86,
+    "prompt_tokens": 549,
+    "completion_tokens": 453,
+    "cost_usd": 0.000204
+  },
+  {
+    "ticket_id": "ticket_071",
+    "category": "access",
+    "severity": 4,
+    "summary": "Пользователь сменил телефон для двухфакторной аутентификации и не может войти в систему.",
+    "entities": [
+      "STARTER"
+    ],
+    "customer_quotes": [
+      "2FA ТЕЛЕФОН СМЕНИЛ",
+      "КАК ВОЙТИ?",
+      "СРОЧНО"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.56,
+    "prompt_tokens": 551,
+    "completion_tokens": 442,
+    "cost_usd": 0.000201
+  },
+  {
+    "ticket_id": "ticket_072",
+    "category": "access",
+    "severity": 3,
+    "summary": "Пользователь сообщает, что ссылка сброса пароля истекла, прошло 2 часа, и он переживает за свои данные.",
+    "entities": [],
+    "customer_quotes": [
+      "Ссылка сброса пароля expired",
+      "прошло 2 часа",
+      "Очень переживаю за данные"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.82,
+    "prompt_tokens": 544,
+    "completion_tokens": 402,
+    "cost_usd": 0.000189
+  },
+  {
+    "ticket_id": "ticket_073",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Пользователь сообщает о таймауте на myblog.net и подозревает DDoS-атаку, запрашивает ETA.",
+    "entities": [
+      "myblog.net",
+      "Business plan"
+    ],
+    "customer_quotes": [
+      "myblog.net timeout",
+      "DDoS?",
+      "нужен ETA"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.47,
+    "prompt_tokens": 546,
+    "completion_tokens": 297,
+    "cost_usd": 0.00016
+  },
+  {
+    "ticket_id": "ticket_074",
+    "category": "incident",
+    "severity": 5,
+    "summary": "DNS не разрешается для домена SHOP-EXAMPLE.RU уже 3 дня, проект не работает, требуется срочное вмешательство.",
+    "entities": [
+      "SHOP-EXAMPLE.RU"
+    ],
+    "customer_quotes": [
+      "DNS НЕ РЕЗОЛВИТСЯ УЖЕ 3 ДЕНЬ",
+      "ПРОЕКТ ЛЕЖИТ",
+      "СРОЧНО!!!"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.01,
+    "prompt_tokens": 563,
+    "completion_tokens": 320,
+    "cost_usd": 0.000168
+  },
+  {
+    "ticket_id": "ticket_075",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Полный outage кластера 185.169.255.161, клиенты не могут оплатить",
+    "entities": [
+      "185.169.255.161"
+    ],
+    "customer_quotes": [
+      "Полный outage кластера 185.169.255.161",
+      "клиенты не могут оплатить",
+      "INCIDENT Ответьте быстрее!"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.38,
+    "prompt_tokens": 549,
+    "completion_tokens": 304,
+    "cost_usd": 0.000162
+  },
+  {
+    "ticket_id": "ticket_076",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Все VPS недоступны, status page молчит.",
+    "entities": [],
+    "customer_quotes": [
+      "Production down — все VPS недоступны, status page молчит.",
+      "severity max Trace: ping 100%"
+    ],
+    "persona_id": null,
+    "latency_sec": 6.13,
+    "prompt_tokens": 542,
+    "completion_tokens": 603,
+    "cost_usd": 0.000245
+  },
+  {
+    "ticket_id": "ticket_077",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Клиент сообщает о таймауте на сайте shop-example.ru, подозревает DDoS, требует ETA.",
+    "entities": [
+      "shop-example.ru",
+      "Business plan"
+    ],
+    "customer_quotes": [
+      "DDoS? shop-example.ru timeout",
+      "Business plan",
+      "нужен ETA"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.27,
+    "prompt_tokens": 541,
+    "completion_tokens": 374,
+    "cost_usd": 0.00018
+  },
+  {
+    "ticket_id": "ticket_078",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Пользователь сообщает о таймауте на домене api-startup.io, подозревает DDoS и запрашивает ETA.",
+    "entities": [
+      "api-startup.io",
+      "Business plan"
+    ],
+    "customer_quotes": [
+      "DDoS?",
+      "api-startup.io timeout",
+      "нужен ETA"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.15,
+    "prompt_tokens": 546,
+    "completion_tokens": 438,
+    "cost_usd": 0.000199
+  },
+  {
+    "ticket_id": "ticket_079",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Пользователь сообщает, что сайт myblog.net не открывается уже 3 часа, просит объяснить простыми словами.",
+    "entities": [
+      "myblog.net",
+      "185.220.1.73",
+      "pro"
+    ],
+    "customer_quotes": [
+      "САЙТ ЛЕЖИТ!",
+      "myblog.net не открывается уже 3 часа!"
+    ],
+    "persona_id": null,
+    "latency_sec": 6.34,
+    "prompt_tokens": 564,
+    "completion_tokens": 538,
+    "cost_usd": 0.00023
+  },
+  {
+    "ticket_id": "ticket_080",
+    "category": "incident",
+    "severity": 4,
+    "summary": "Клиент сообщает о возможной DDoS-атаке на домен myblog.net, тайм-ауте и просит ETA, беспокоясь о данных.",
+    "entities": [
+      "myblog.net",
+      "Business"
+    ],
+    "customer_quotes": [
+      "DDoS? myblog.net timeout",
+      "нужен ETA",
+      "Очень переживаю за данные"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.99,
+    "prompt_tokens": 543,
+    "completion_tokens": 319,
+    "cost_usd": 0.000165
+  },
+  {
+    "ticket_id": "ticket_081",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Сайт shop-example.ru недоступен два дня и дважды списано 2990 руб. по инвойсу INV-44201",
+    "entities": [
+      "shop-example.ru",
+      "INV-44201",
+      "business"
+    ],
+    "customer_quotes": [
+      "Сайт shop-example.ru лежит второй день",
+      "с карты списали 2990 ₽ дважды!",
+      "invoice INV-44201"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.66,
+    "prompt_tokens": 554,
+    "completion_tokens": 492,
+    "cost_usd": 0.000215
+  },
+  {
+    "ticket_id": "ticket_082",
+    "category": "access",
+    "severity": 3,
+    "summary": "Клиент не может войти в панель из-за неисправности 2FA и настроить DNS для домена shop-example.ru с IP 185.12.44.197.",
+    "entities": [
+      "shop-example.ru",
+      "185.12.44.197"
+    ],
+    "customer_quotes": [
+      "Не могу войти в панель (2FA сломалась)",
+      "не могу настроить DNS для shop-example.ru ip=185.12.44.197"
+    ],
+    "persona_id": null,
+    "latency_sec": 6.19,
+    "prompt_tokens": 564,
+    "completion_tokens": 612,
+    "cost_usd": 0.00025
+  },
+  {
+    "ticket_id": "ticket_083",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Проблема с долгим созданием заказа ORD-442589 и падением production сервера 185.12.44.85.",
+    "entities": [
+      "ORD-442589",
+      "185.12.44.85"
+    ],
+    "customer_quotes": [
+      "order ORD-442589 building 2 часа",
+      "production на 185.12.44.85 уже down"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.27,
+    "prompt_tokens": 558,
+    "completion_tokens": 367,
+    "cost_usd": 0.000181
+  },
+  {
+    "ticket_id": "ticket_084",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Запрос на downgrade тарифа и refund по инвойсу INV-44201.",
+    "entities": [
+      "INV-44201",
+      "Starter"
+    ],
+    "customer_quotes": [
+      "Хочу downgrade на Starter и refund за неиспользованные дни.",
+      "invoice INV-44201"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.47,
+    "prompt_tokens": 558,
+    "completion_tokens": 247,
+    "cost_usd": 0.000147
+  },
+  {
+    "ticket_id": "ticket_085",
+    "category": "bug",
+    "severity": 3,
+    "summary": "Проблема с применением SSH ключа на сервере 185.12.44.148 и блокировкой входа после сброса пароля.",
+    "entities": [
+      "185.12.44.148"
+    ],
+    "customer_quotes": [
+      "SSH ключ не применился на 185.12.44.148",
+      "панель блокирует login после reset пароля",
+      "Я новичок, объясните простыми словами?"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.0,
+    "prompt_tokens": 564,
+    "completion_tokens": 462,
+    "cost_usd": 0.000208
+  },
+  {
+    "ticket_id": "ticket_086",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Все VPS недоступны, production down.",
+    "entities": [],
+    "customer_quotes": [
+      "Production down — все VPS недоступны",
+      "status page молчит",
+      "объясните простыми словами"
+    ],
+    "persona_id": null,
+    "latency_sec": 4.11,
+    "prompt_tokens": 549,
+    "completion_tokens": 336,
+    "cost_usd": 0.000171
+  },
+  {
+    "ticket_id": "ticket_087",
+    "category": "incident",
+    "severity": 5,
+    "summary": "Клиент сообщает о таймауте на сайте client-site.ru, подозрение на DDoS, запрашивает ETA по плану Business.",
+    "entities": [
+      "client-site.ru",
+      "Business plan"
+    ],
+    "customer_quotes": [
+      "DDoS? client-site.ru timeout",
+      "нужен ETA",
+      "Ответьте быстрее!"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.72,
+    "prompt_tokens": 540,
+    "completion_tokens": 302,
+    "cost_usd": 0.00016
+  },
+  {
+    "ticket_id": "ticket_088",
+    "category": "incident",
+    "severity": 5,
+    "summary": "DNS не резолвится для домена api-startup.io уже 3 дня, проект недоступен.",
+    "entities": [
+      "api-startup.io"
+    ],
+    "customer_quotes": [
+      "DNS НЕ РЕЗОЛВИТСЯ УЖЕ 3 ДЕНЬ",
+      "ПРОЕКТ ЛЕЖИТ",
+      "DOMAIN=API-STARTUP.IO СРОЧНО!!!"
+    ],
+    "persona_id": null,
+    "latency_sec": 5.03,
+    "prompt_tokens": 568,
+    "completion_tokens": 510,
+    "cost_usd": 0.000222
+  },
+  {
+    "ticket_id": "ticket_089",
+    "category": "incident",
+    "severity": 5,
+    "summary": "DNS не резолвится уже 3 дня, проект не работает, домен client-site.ru.",
+    "entities": [
+      "client-site.ru"
+    ],
+    "customer_quotes": [
+      "DNS не резолвится уже 3 день",
+      "проект лежит",
+      "domain=client-site.ru"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.27,
+    "prompt_tokens": 551,
+    "completion_tokens": 210,
+    "cost_usd": 0.000136
+  },
+  {
+    "ticket_id": "ticket_090",
+    "category": "billing",
+    "severity": 2,
+    "summary": "Запрос стоимости превышения трафика для тарифа Business.",
+    "entities": [
+      "Business"
+    ],
+    "customer_quotes": [
+      "сколько стоит overage за GB?"
+    ],
+    "persona_id": null,
+    "latency_sec": 3.17,
+    "prompt_tokens": 535,
+    "completion_tokens": 197,
+    "cost_usd": 0.00013
+  }
+]

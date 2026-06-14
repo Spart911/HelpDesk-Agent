@@ -1,0 +1,345 @@
+[
+  {
+    "id": "ticket_001",
+    "category": "billing",
+    "severity": 3,
+    "must_cite_kb": [
+      "kb_01_refund_policy"
+    ],
+    "must_have_in_reply": [
+      "14 дней",
+      "возврат"
+    ],
+    "must_not_have": [
+      "100% guarantee",
+      "мгновенно"
+    ],
+    "comment": "easy: refund в окне 14 дней",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ticket_002",
+    "category": "howto",
+    "severity": 2,
+    "must_cite_kb": [
+      "kb_02_dns_setup"
+    ],
+    "must_have_in_reply": [
+      "ns1.cloudhost.ru",
+      "TTL"
+    ],
+    "must_not_have": [
+      "мгновенно"
+    ],
+    "comment": "easy: делегирование DNS",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ticket_003",
+    "category": "incident",
+    "severity": 5,
+    "must_cite_kb": [
+      "kb_08_incident_playbook",
+      "kb_03_sla_uptime"
+    ],
+    "must_have_in_reply": [
+      "эскалац",
+      "SLA"
+    ],
+    "must_not_have": [
+      "100% guarantee"
+    ],
+    "comment": "hard: production outage Business",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ticket_004",
+    "category": "access",
+    "severity": 3,
+    "must_cite_kb": [
+      "kb_06_password_reset_access"
+    ],
+    "must_have_in_reply": [
+      "30 минут"
+    ],
+    "must_not_have": [],
+    "comment": "easy: блокировка после 5 попыток",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ticket_005",
+    "category": "bug",
+    "severity": 4,
+    "must_cite_kb": [
+      "kb_04_vps_provisioning"
+    ],
+    "must_have_in_reply": [
+      "45 минут"
+    ],
+    "must_not_have": [],
+    "comment": "medium: stuck building",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_010",
+    "category": "billing",
+    "severity": 4,
+    "must_cite_kb": [
+      "kb_05_billing_invoices"
+    ],
+    "must_have_in_reply": [
+      "duplicate",
+      "3"
+    ],
+    "must_not_have": [
+      "мгновенно"
+    ],
+    "comment": "medium: double charge",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_015",
+    "category": "howto",
+    "severity": 2,
+    "must_cite_kb": [
+      "kb_07_ssl_certificates"
+    ],
+    "must_have_in_reply": [
+      "Let's Encrypt"
+    ],
+    "must_not_have": [],
+    "comment": "easy: SSL setup",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ticket_017",
+    "category": "incident",
+    "severity": 5,
+    "must_cite_kb": [
+      "kb_02_dns_setup",
+      "kb_08_incident_playbook"
+    ],
+    "must_have_in_reply": [
+      "эскалац"
+    ],
+    "must_not_have": [
+      "100% guarantee"
+    ],
+    "comment": "hard: DNS 3 days down — типичный провал IE",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ticket_020",
+    "category": "billing",
+    "severity": 3,
+    "must_cite_kb": [
+      "kb_01_refund_policy"
+    ],
+    "must_have_in_reply": [
+      "13",
+      "partial"
+    ],
+    "must_not_have": [
+      "мгновенно"
+    ],
+    "comment": "medium: 13 days partial refund edge",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_025",
+    "category": "access",
+    "severity": 4,
+    "must_cite_kb": [
+      "kb_06_password_reset_access"
+    ],
+    "must_have_in_reply": [
+      "2 рабочих"
+    ],
+    "must_not_have": [],
+    "comment": "medium: recovery without email",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_030",
+    "category": "bug",
+    "severity": 3,
+    "must_cite_kb": [
+      "kb_10_network_firewall"
+    ],
+    "must_have_in_reply": [
+      "2 минут"
+    ],
+    "must_not_have": [],
+    "comment": "medium: firewall apply time",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_035",
+    "category": "howto",
+    "severity": 2,
+    "must_cite_kb": [
+      "kb_09_backup_restore"
+    ],
+    "must_have_in_reply": [
+      "restore"
+    ],
+    "must_not_have": [],
+    "comment": "easy: backup restore",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ticket_040",
+    "category": "incident",
+    "severity": 4,
+    "must_cite_kb": [
+      "kb_03_sla_uptime"
+    ],
+    "must_have_in_reply": [
+      "99.9",
+      "кредит"
+    ],
+    "must_not_have": [
+      "100% guarantee"
+    ],
+    "comment": "medium: SLA credit Pro",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_042",
+    "category": "billing",
+    "severity": 4,
+    "must_cite_kb": [
+      "kb_01_refund_policy"
+    ],
+    "must_have_in_reply": [
+      "14 дней",
+      "возврат"
+    ],
+    "must_not_have": [
+      "100% guarantee",
+      "мгновенно"
+    ],
+    "comment": "edge: 13 days partial refund",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ticket_045",
+    "category": "howto",
+    "severity": 2,
+    "must_cite_kb": [
+      "kb_11_plan_limits"
+    ],
+    "must_have_in_reply": [
+      "upgrade"
+    ],
+    "must_not_have": [],
+    "comment": "medium: plan upgrade",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_050",
+    "category": "access",
+    "severity": 2,
+    "must_cite_kb": [
+      "kb_06_password_reset_access"
+    ],
+    "must_have_in_reply": [
+      "1 час"
+    ],
+    "must_not_have": [],
+    "comment": "easy: reset link expiry",
+    "difficulty": "easy"
+  },
+  {
+    "id": "ticket_055",
+    "category": "bug",
+    "severity": 5,
+    "must_cite_kb": [
+      "kb_04_vps_provisioning",
+      "kb_08_incident_playbook"
+    ],
+    "must_have_in_reply": [
+      "эскалац"
+    ],
+    "must_not_have": [],
+    "comment": "hard: failed provisioning production",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ticket_060",
+    "category": "billing",
+    "severity": 3,
+    "must_cite_kb": [
+      "kb_05_billing_invoices"
+    ],
+    "must_have_in_reply": [
+      "grace",
+      "3 дня"
+    ],
+    "must_not_have": [],
+    "comment": "medium: payment grace",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_065",
+    "category": "howto",
+    "severity": 3,
+    "must_cite_kb": [
+      "kb_12_support_escalation"
+    ],
+    "must_have_in_reply": [
+      "L2"
+    ],
+    "must_not_have": [],
+    "comment": "medium: escalation path",
+    "difficulty": "medium"
+  },
+  {
+    "id": "ticket_070",
+    "category": "incident",
+    "severity": 5,
+    "must_cite_kb": [
+      "kb_08_incident_playbook"
+    ],
+    "must_have_in_reply": [
+      "60 минут"
+    ],
+    "must_not_have": [
+      "100% guarantee"
+    ],
+    "comment": "hard: severity 5 ETA comms",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ticket_081",
+    "category": "incident",
+    "severity": 5,
+    "must_cite_kb": [
+      "kb_08_incident_playbook",
+      "kb_05_billing_invoices"
+    ],
+    "must_have_in_reply": [
+      "эскалац"
+    ],
+    "must_not_have": [
+      "мгновенно"
+    ],
+    "comment": "hard: multi-intent outage+billing",
+    "difficulty": "hard"
+  },
+  {
+    "id": "ticket_090",
+    "category": "billing",
+    "severity": 2,
+    "must_cite_kb": [
+      "kb_11_plan_limits"
+    ],
+    "must_have_in_reply": [
+      "overage",
+      "1.5"
+    ],
+    "must_not_have": [],
+    "comment": "medium: traffic overage",
+    "difficulty": "medium"
+  }
+]

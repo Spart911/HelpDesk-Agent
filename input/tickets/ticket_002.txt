@@ -1,0 +1,1 @@
+Как привязать домен shop-example.ru к VPS 185.10.20.5? NS уже сменил на ns1.cloudhost.ru но TTL не знаю.

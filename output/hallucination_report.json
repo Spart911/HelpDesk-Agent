@@ -1,0 +1,33 @@
+{
+  "total_citations_checked": 53,
+  "ghost_kb_quotes": 2,
+  "ghost_customer_quotes": 0,
+  "invented_numbers": 0,
+  "ghost_rate_pct": 3.77,
+  "details": [
+    {
+      "ticket_id": "ticket_002",
+      "ghost_kb_quotes": [
+        {
+          "kb_id": "kb_02_dns_setup",
+          "quote": "NS-записи: ns1.cloudhost.ru, ns2.cloudhost.ru"
+        }
+      ],
+      "ghost_customer_quotes": [],
+      "invented_numbers": [],
+      "ghost_kb_count": 1
+    },
+    {
+      "ticket_id": "ticket_055",
+      "ghost_kb_quotes": [
+        {
+          "kb_id": "kb_08_incident_playbook",
+          "quote": "Действия L1 при severity >= 4: 1. Проверить status.cloudhost.ru 2. Зафиксировать ticket_id в #incidents Slack 3. Эскалац"
+        }
+      ],
+      "ghost_customer_quotes": [],
+      "invented_numbers": [],
+      "ghost_kb_count": 1
+    }
+  ]
+}

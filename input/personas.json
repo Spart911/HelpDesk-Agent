@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p_01",
+    "name": "Алексей К.",
+    "segment": "solo_dev",
+    "plan": "starter",
+    "tech_level": "intermediate",
+    "tone": "impatient",
+    "typical_issues": [
+      "dns",
+      "billing"
+    ]
+  },
+  {
+    "id": "p_02",
+    "name": "Мария С.",
+    "segment": "agency",
+    "plan": "business",
+    "tech_level": "advanced",
+    "tone": "formal",
+    "typical_issues": [
+      "incident",
+      "sla"
+    ]
+  },
+  {
+    "id": "p_03",
+    "name": "Дмитрий В.",
+    "segment": "startup",
+    "plan": "pro",
+    "tech_level": "beginner",
+    "tone": "confused",
+    "typical_issues": [
+      "howto",
+      "access"
+    ]
+  },
+  {
+    "id": "p_04",
+    "name": "Елена П.",
+    "segment": "ecommerce",
+    "plan": "business",
+    "tech_level": "intermediate",
+    "tone": "urgent",
+    "typical_issues": [
+      "incident",
+      "billing"
+    ]
+  },
+  {
+    "id": "p_05",
+    "name": "Игорь Н.",
+    "segment": "solo_dev",
+    "plan": "starter",
+    "tech_level": "advanced",
+    "tone": "sarcastic",
+    "typical_issues": [
+      "bug",
+      "dns"
+    ]
+  },
+  {
+    "id": "p_06",
+    "name": "Ольга Т.",
+    "segment": "enterprise",
+    "plan": "enterprise",
+    "tech_level": "intermediate",
+    "tone": "formal",
+    "typical_issues": [
+      "access",
+      "billing"
+    ]
+  },
+  {
+    "id": "p_07",
+    "name": "Сергей Л.",
+    "segment": "agency",
+    "plan": "pro",
+    "tech_level": "beginner",
+    "tone": "polite",
+    "typical_issues": [
+      "howto",
+      "ssl"
+    ]
+  },
+  {
+    "id": "p_08",
+    "name": "Анна Р.",
+    "segment": "startup",
+    "plan": "starter",
+    "tech_level": "intermediate",
+    "tone": "caps_angry",
+    "typical_issues": [
+      "billing",
+      "bug"
+    ]
+  },
+  {
+    "id": "p_09",
+    "name": "Павел М.",
+    "segment": "solo_dev",
+    "plan": "pro",
+    "tech_level": "advanced",
+    "tone": "technical",
+    "typical_issues": [
+      "incident",
+      "firewall"
+    ]
+  },
+  {
+    "id": "p_10",
+    "name": "Наталья Г.",
+    "segment": "ecommerce",
+    "plan": "business",
+    "tech_level": "beginner",
+    "tone": "worried",
+    "typical_issues": [
+      "backup",
+      "access"
+    ]
+  }
+]

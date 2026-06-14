@@ -1,0 +1,1 @@
+Полный outage кластера 185.80.1.1, Business plan, severity 5 — как часто обновления ETA?

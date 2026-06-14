@@ -1,0 +1,94 @@
+{
+  "count": 22,
+  "mean_score": 0.925,
+  "reports": [
+    {
+      "ticket_id": "ticket_001",
+      "overall_score": 0.65
+    },
+    {
+      "ticket_id": "ticket_002",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_003",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_004",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_005",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_010",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_015",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_017",
+      "overall_score": 0.925
+    },
+    {
+      "ticket_id": "ticket_020",
+      "overall_score": 0.95
+    },
+    {
+      "ticket_id": "ticket_025",
+      "overall_score": 0.975
+    },
+    {
+      "ticket_id": "ticket_030",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_035",
+      "overall_score": 0.2
+    },
+    {
+      "ticket_id": "ticket_040",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_042",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_045",
+      "overall_score": 0.9
+    },
+    {
+      "ticket_id": "ticket_050",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_055",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_060",
+      "overall_score": 0.95
+    },
+    {
+      "ticket_id": "ticket_065",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_070",
+      "overall_score": 1.0
+    },
+    {
+      "ticket_id": "ticket_081",
+      "overall_score": 0.8
+    },
+    {
+      "ticket_id": "ticket_090",
+      "overall_score": 1.0
+    }
+  ]
+}

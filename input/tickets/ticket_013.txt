@@ -1,0 +1,1 @@
+VPS order_id=ORD-120422 в статусе building уже 50 минут. Это нормально? Trace: ping timeout.

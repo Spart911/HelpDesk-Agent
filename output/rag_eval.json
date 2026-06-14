@@ -1,0 +1,141 @@
+{
+  "strategy": "recursive",
+  "k": 5,
+  "hit_rate_at_k": 0.9,
+  "results": [
+    {
+      "id": 1,
+      "question": "Срок полного возврата на тарифе Starter?",
+      "gold_kb": [
+        "kb_01_refund_policy"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_01_refund_policy",
+        "kb_09_backup_restore"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Какие NS для делегирования домена?",
+      "gold_kb": [
+        "kb_02_dns_setup"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_07_ssl_certificates",
+        "kb_02_dns_setup",
+        "kb_01_refund_policy",
+        "kb_05_billing_invoices"
+      ]
+    },
+    {
+      "id": 3,
+      "question": "SLA uptime для Pro?",
+      "gold_kb": [
+        "kb_03_sla_uptime"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_03_sla_uptime",
+        "kb_07_ssl_certificates",
+        "kb_02_dns_setup",
+        "kb_08_incident_playbook"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Сколько ждать provisioning VPS Starter?",
+      "gold_kb": [
+        "kb_04_vps_provisioning"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_04_vps_provisioning",
+        "kb_09_backup_restore"
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Grace period при просрочке оплаты?",
+      "gold_kb": [
+        "kb_05_billing_invoices"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_11_plan_limits",
+        "kb_01_refund_policy",
+        "kb_05_billing_invoices",
+        "kb_03_sla_uptime",
+        "kb_06_password_reset_access"
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Блокировка панели после неудачных входов?",
+      "gold_kb": [
+        "kb_06_password_reset_access"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_10_network_firewall",
+        "kb_01_refund_policy",
+        "kb_12_support_escalation",
+        "kb_06_password_reset_access"
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Лимит сертификатов Let's Encrypt в неделю?",
+      "gold_kb": [
+        "kb_07_ssl_certificates"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_07_ssl_certificates",
+        "kb_01_refund_policy",
+        "kb_06_password_reset_access"
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Когда эскалировать на L2?",
+      "gold_kb": [
+        "kb_08_incident_playbook"
+      ],
+      "hit": 0.0,
+      "retrieved_kb": [
+        "kb_07_ssl_certificates",
+        "kb_02_dns_setup",
+        "kb_01_refund_policy",
+        "kb_12_support_escalation"
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Срок хранения бэкапов Pro?",
+      "gold_kb": [
+        "kb_09_backup_restore"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_01_refund_policy",
+        "kb_09_backup_restore"
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Anti-DDoS лимит на Business?",
+      "gold_kb": [
+        "kb_10_network_firewall"
+      ],
+      "hit": 1.0,
+      "retrieved_kb": [
+        "kb_03_sla_uptime",
+        "kb_07_ssl_certificates",
+        "kb_10_network_firewall",
+        "kb_01_refund_policy"
+      ]
+    }
+  ]
+}

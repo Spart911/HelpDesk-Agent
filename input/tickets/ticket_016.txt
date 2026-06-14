@@ -1,0 +1,1 @@
+Firewall rule добавил, но порт 443 closed снаружи 185.15.117.151. Trace: ping timeout. (опечатка)
